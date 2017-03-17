@@ -1,5 +1,5 @@
 > "I want to chronicle the development of the game for posterity."
->     \- Person who is thinking about future career prospects and learning.
+   \- Person who is thinking about future career prospects and learning.
 
 _This is all for an initial alpha encapsulating the core mechanics, online in a basic sense, presented via a friendly interface. Every feature should be if not fully realised then hinted and alluded to._
 
@@ -35,6 +35,7 @@ Asset list:
 
 ### Promotion (yes, this is still work...)
 Once the initial demo is done, using some contacts below, send copy with invitation for endorsement and feedback.
+
 ######White-hat:
 - [United for Wildlife](https://www.unitedforwildlife.org/#!/join-us)
 - Tab Newcastle
