@@ -18,16 +18,16 @@ Flat-style, vector graphics for animals. Each animal will have a primary, second
 
 Asset list:
 - Characters
--- Bear
--- Lion
--- Snake 
+    - Bear
+    - Lion
+    - Snake 
 - Tutorial Graphics
--- Smoggy City
+    - Smoggy City
 - Icons
--- Turn Timer
--- Finished Turn
--- Action Point
--- Tile progressions
+    - Turn Timer
+    - Finished Turn
+    - Action Point
+    - Tile progressions
 - Timeline
 - Overall Mockup of main play
 - Logo
@@ -36,7 +36,7 @@ Asset list:
 ### Promotion (yes, this is still work...)
 Once the initial demo is done, using some contacts below, send copy with invitation for endorsement and feedback.
 
-######White-hat:
+###### White-hat:
 - [United for Wildlife](https://www.unitedforwildlife.org/#!/join-us)
 - Tab Newcastle
 
