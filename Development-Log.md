@@ -1,5 +1,5 @@
-> I want to chronicle the development of the game for posterity.
->     \- Person who is thinking about future career prospects and career-learning.
+> "I want to chronicle the development of the game for posterity."
+>     \- Person who is thinking about future career prospects and learning.
 
 _This is all for an initial alpha encapsulating the core mechanics, online in a basic sense, presented via a friendly interface. Every feature should be if not fully realised then hinted and alluded to._
 
